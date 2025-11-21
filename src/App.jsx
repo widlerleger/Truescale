@@ -79,7 +79,7 @@ const staggerContainer = {
       <nav className="fixed w-full bg-white/95 backdrop-blur-sm border-b border-gray-200 z-50">
         <div className="container px-4">
           <div className="flex items-center justify-between h-16">
-            <a href="#" className="text-2xl font-bold bg-linear-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent">
+            <a href="#" className="text-4xl p-2 font-bold bg-linear-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent">
               TrueScale
             </a>
 
@@ -150,7 +150,7 @@ const staggerContainer = {
             </h1>
             <p className="text-xl text-gray-600 mb-12">
               We specialize in building powerful, cost-effective Bubble.io applications
-              that scale with your business. Get started with your MVP for just $500.
+              that scale with your business. Get started with your MVP for just $700.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="#pricing" className="btn-primary">View Pricing</a>
@@ -272,7 +272,7 @@ const staggerContainer = {
               <div className="absolute top-0 right-0 w-24 h-24 bg-linear-to-br from-indigo-500 to-purple-500 opacity-10 rounded-full translate-x-8 -translate-y-8"></div>
               <div className="p-8">
                 <h3 className="text-2xl font-bold mb-2 text-gray-800">MVP Package</h3>
-                <div className="text-5xl font-bold text-indigo-600 mb-6">$500</div>
+                <div className="text-5xl font-bold text-indigo-600 mb-6">$700</div>
                 <ul className="space-y-4 mb-8">
                   {[
                     'Basic Bubble.io setup',
@@ -366,10 +366,10 @@ const staggerContainer = {
 
 
       {/* Footer */}
-      <footer className="bg-primary text-white py-12">
+      <footer className="  bg-indigo-600  border-spacing-5  text-white py-12">
         <div className="container">
           <div className="text-center">
-            <div className="text-2xl font-bold mb-6">TrueScale</div>
+            <div className="text-8xl font-bold p-2 mb-6">TrueScale</div>
             <p className="text-white/80 max-w-md mx-auto mb-8">
               Building powerful Bubble.io applications that scale without breaking the bank
             </p>
